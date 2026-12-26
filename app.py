@@ -21,4 +21,6 @@ st.markdown("<h1 style='color:#FFFFFF; font-size:60px; text-align:center;'>Verif
 st.markdown("<p style='color:#A3A3A3; font-size:17px; text-align:center;'>Put link, I will tell if it is real or fake</p>", unsafe_allow_html=True)
 
 if st.button("Check Karo"):
-    st.write("Button daba!")
+    a = st.chat_input("ask")
+st.write(a)
+
