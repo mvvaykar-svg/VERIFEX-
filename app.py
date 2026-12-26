@@ -1,5 +1,4 @@
 import streamlit as st
-import fastapi as FastAPI
 
 st.markdown("""
 <style>
