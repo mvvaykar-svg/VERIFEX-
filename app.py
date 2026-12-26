@@ -22,5 +22,5 @@ st.markdown("<p style='color:#A3A3A3; font-size:17px; text-align:center;'>Put li
 
 if st.button("Check Karo"):
     st.chat_input("ask")
-    st.write(st.chat_input("ask")
+    st.write(st.chat_input("ask"))
 
