@@ -20,7 +20,12 @@ st.markdown("<h1 style='color:#FFFFFF; font-size:60px; text-align:center;'>Verif
 
 st.markdown("<p style='color:#A3A3A3; font-size:17px; text-align:center;'>Put link, I will tell if it is real or fake</p>", unsafe_allow_html=True)
 
-if st.button("Check Karo"):
+if st.button("link"):
+    st.write("linkkkkkkk!")
     st.chat_input("ask")
-    st.write(st.chat_input("ask"))
+    st.rerun()
+
+if st.button("photo")
+    st.write("photoooo!")
+    st.chat_input("photo")
 
