@@ -25,7 +25,7 @@ if st.button("link"):
     st.chat_input("ask")
     st.rerun()
 
-if st.button("photo")
+if st.button("photo"):
     st.write("photoooo!")
     st.chat_input("photo")
 
